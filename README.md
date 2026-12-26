@@ -1,72 +1,69 @@
-# fgkb-llm — deep conceptual semantics from FunGramKB for open LLMs
+# Definitional knowledge for LLM reasoning: FunGramKB as context or as a reasoner
 
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23271854.svg)](https://doi.org/10.5281/zenodo.23271854)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
-![Tests](https://img.shields.io/badge/tests-63%20passing-brightgreen.svg)
-![Preregistered](https://img.shields.io/badge/analysis%20plan-preregistered%20(prereg--v1)-purple.svg)
 
-Can a linguistically grounded knowledge base make small open LLMs reason better about word meaning — and is the
-gain **reasoning with the knowledge** rather than recall? This repository holds the code, benchmark generator and
-analysis of paper 1 of the FunGramKB × LLM project (manuscript under review).
+Should a language model be **given** formal knowledge and left to reason with it, or should it only **translate** the
+question and let a symbolic reasoner do the inference? This repository compares both options with the same source of
+knowledge: the meaning postulates of [FunGramKB](https://fungramkb.ucam.edu), a multilingual lexico-conceptual knowledge base.
 
-**Headline results (main study, 1 484 test items, 3 model families):**
+It contains the code, the FGKB-Reason benchmark, the model predictions, the expert annotations and the analyses of the paper
+(manuscript in preparation).
 
-| | Qwen2.5-7B | Llama-3.1-8B | OLMo-3-7B |
+**Contents:** [Results](#results) · [An example](#an-example) · [The two routes](#the-two-routes) · [Benchmark](#the-fgkb-reason-benchmark) ·
+[Conditions](#conditions) · [Limitations](#scope-and-limitations) · [Quick start](#quick-start-no-gpu-toy-knowledge-base) ·
+[Reproduction](#reproducing-the-main-study) · [Data](#data-availability)
+
+## Results
+
+Three open-weight models, 1,484 test items in English and Spanish, eight prespecified conditions.
+
+| Accuracy (%) | Qwen2.5-7B | Llama-3.1-8B | OLMo-3-7B |
 |---|:---:|:---:|:---:|
-| No knowledge (B1) | 47.6 | 40.6 | 45.5 |
-| FunGramKB graph context (G2) | **71.4** | **55.2** | **68.2** |
-| Neuro-symbolic: LLM → COREL query → reasoner (N1P2) | **86.8** | **85.5** | **80.1** |
+| No external knowledge (NoKB) | 47.6 | 40.6 | 45.5 |
+| Verbalised postulates in the prompt (Postulates) | 71.4 | 55.2 | 68.2 |
+| LLM fills a query, the reasoner answers (SlotQuery) | **86.8** | **85.5** | **80.1** |
 
-Accuracy (%) on the deep-reasoning contrast subset. G2 beats no knowledge, the bare taxonomy, WordNet and
-corrupted postulates in all three models; the neuro-symbolic route adds 13–31 points more, with a checkable proof
-for every answer.
+| Precision of the *yes*/*no* answers (%) | Qwen2.5-7B | Llama-3.1-8B | OLMo-3-7B |
+|---|:---:|:---:|:---:|
+| Postulates | 70.3 | 59.2 | 68.9 |
+| SlotQuery | **99.7** | **99.3** | **97.7** |
 
----
+- **Definitional knowledge helps.** Postulates add 15–24 points over no knowledge, also on invented concepts, and beat the
+  taxonomy alone, WordNet and postulates assigned to the wrong concepts.
+- **Structured retrieval delivers more complete evidence.** The context contains the whole derivation in 99.1 % of the *yes*/*no* items,
+  against 87.1 % with dense retrieval, and is shorter (an estimated 118 tokens on average, against 426). The study does not establish how much of the
+  difference in accuracy is due to this, nor which formal feature of the postulates is responsible for the gain.
+- **Symbolic execution is precise but leaves more questions open.** For Qwen and OLMo, Postulates is more accurate on the
+  *yes*/*no* items (by 9.0 and 5.6 points). The overall advantage of SlotQuery grows with the share of undetermined items, 37 % here.
+- **Semantic parsing is a major bottleneck.** On free paraphrases, exact query matches fall by 38–45 points and answer accuracy by 17–22.
+- **A right answer can hide a wrong query.** An unmatched query often yields *undetermined*, which may be correct by accident. Queries
+  should be evaluated together with answers.
+- **On fixed templates no LLM is needed.** A deterministic parser (RuleQuery, exploratory) reaches 91.6 %, but drops to 48.7 % on free
+  paraphrases, where the LLMs score 59.2–70.7 %.
 
-## How it works
+## An example
 
-```mermaid
-flowchart LR
-    subgraph KB["FunGramKB"]
-        EX["Export (TSV)<br/>ontology · lexica · COREL postulates"]
-    end
-    EX -->|convert_export.py| J["Canonical KB<br/>(JSON)"]
-    J -->|Lark grammar| F["Facts: IS-A,<br/>strict / defeasible properties"]
-    F --> R["ASP reasoner<br/>(clingo)"]
-    R -->|gold answers + proofs| B["FGKB-Reason<br/>benchmark EN/ES"]
-    J -->|NLG| B
-    B --> C{"Conditions"}
-    J --> C
-    C --> M["Open LLMs<br/>(vLLM)"]
-    M --> A["Analysis<br/>cluster tests · GLMM · TOST"]
-    R -.->|N1 pipelines| C
-```
-
-* **Gold answers never come from an LLM.** Every item is answered by an answer-set-programming reasoner over the
-  knowledge base, which also returns the proof (IS-A chain + postulate used).
-* **Bilingual twins.** Each item exists in English and Spanish; twins share a cluster id and are analysed together.
-* **Shortcut-proof.** Labels are balanced per queried property, so a classifier that sees only the question stays
-  at or below the majority baseline; pseudoword concepts test reasoning on knowledge no model can have memorised.
-
-### The ontology the benchmark is built on
+*Is blackmail violent?* Nothing in the definition of blackmail says so. The answer follows from the properties of its ancestors:
 
 ```mermaid
 flowchart BT
-    BL["+BLACKMAIL_00"] --> CO["+CORRUPTION_00"]
-    CO --> PC["+PROPERTY_CRIME_00<br/><i>+ never violent</i>"]
-    PC --> CR["+CRIME_00<br/><i>+ never legal</i>"]
-    CR --> MC["metaconcepts<br/>(cognitive dimensions)"]
-    classDef meta fill:#ede7f6,stroke:#5e35b1,color:#311b92;
-    classDef basic fill:#e3f2fd,stroke:#1e88e5,color:#0d47a1;
-    class MC meta;
-    class BL,CO,PC,CR basic;
+    BL["Blackmail"] -->|IS-A| CO["Corruption"]
+    CO -->|IS-A| PC["Property crime"]
+    PC -->|IS-A| CR["Crime"]
+    PC ---|strict| NV(["not violent"])
+    CR ---|strict| NL(["not legal"])
+    BL -.->|inherits| NV
+    BL -.->|inherits| NL
+    classDef concept fill:#e3f2fd,stroke:#1e88e5,color:#0d47a1;
+    classDef prop fill:#fff3e0,stroke:#fb8c00,color:#7f3f00;
+    class BL,CO,PC,CR concept;
+    class NV,NL prop;
 ```
 
-FunGramKB has three levels: **metaconcepts** (`#`, the upper level, derived from DOLCE, SUMO, WordNet, SIMPLE,
-the Generalized Upper Model and Mikrokosmos), **basic concepts** (`+`, the defining vocabulary of meaning
-postulates) and **terminal concepts** (`$`). Meaning postulates are written in COREL, e.g.
+Meaning postulates are written in COREL. This is the one that defines property crime:
 
 ```
 +(e1: +BE_00 (x1: +PROPERTY_CRIME_00)Theme (x2: +CRIME_00)Referent)
@@ -74,41 +71,109 @@ postulates) and **terminal concepts** (`$`). Meaning postulates are written in C
 *(e3: +OBTAIN_00 (x4: +HUMAN_00)Theme (x5)Referent (f1: x1)Result)
 ```
 
-`+` is strict, `*` defeasible (inherited unless a more specific concept says otherwise). *Is blackmail violent?*
-needs three inference steps: blackmail → corruption → property crime, which is strictly never violent.
+`+` marks a strict predication, `*` a defeasible one (inherited unless a more specific concept says otherwise) and `n` a negation.
+The reasoner gives three answers under an open-world reading:
 
-### Conditions compared
+| Answer | Meaning |
+|---|---|
+| *yes* | the knowledge base supports the property |
+| *no* | the knowledge base supports its negation |
+| *undetermined* | it supports neither |
 
-| Code | What the model receives | Question it answers |
+## The two routes
+
+```mermaid
+flowchart TD
+    Q["Question"] --> LK["Concept linking"]
+    KB[("FunGramKB<br/>taxonomy + postulates")]
+    LK --> SEL
+    LK --> SLOT
+    KB --> SEL
+    KB --> ASP
+    subgraph R1["Route 1 · knowledge as context (Postulates)"]
+        SEL["Select and verbalise<br/>relevant postulates"] --> LLM1["LLM reasons<br/>over the text"]
+    end
+    subgraph R2["Route 2 · knowledge as a reasoner (SlotQuery)"]
+        SLOT["LLM fills the slots<br/>of a formal query"] --> ASP["ASP reasoner<br/>(clingo)"]
+    end
+    LLM1 --> A1["Answer"]
+    ASP --> A2["Answer, with the derivation<br/>of every yes or no"]
+```
+
+| | Knowledge as context | Knowledge as a reasoner |
 |---|---|---|
-| **B1** | the question only | baseline |
-| **G1** | IS-A chains of the concepts | is the taxonomy enough? |
-| **G2** | FunGramKB subgraph: chains + verbalised postulates | does deep semantics help? (H1) |
-| **G3** | WordNet knowledge on the same concepts | is any lexical knowledge enough? (H2) |
-| **G4** | postulates moved to the wrong concepts | is it the content or the format? (H2) |
-| **R1** | dense retrieval of the same verbalised postulates | is the graph structure needed? (H2) |
-| **N1R / N1P2** | nothing: the LLM writes a COREL query, the reasoner answers | execute instead of prompt? (H3) |
-| N1P3 | N1P2 + knowledge-based normalisation of the query | exploratory |
+| Role of the LLM | reads the premises and infers | translates the question |
+| Role of FunGramKB | text in the prompt | executable facts and rules |
+| Strength | covers more *yes*/*no* items for Qwen and OLMo; loses at most 6.1 points on free paraphrases | precise, traceable *yes*/*no* answers |
+| Weakness | 30–41 % of its *yes*/*no* answers are wrong | a poor translation looks like missing knowledge |
 
-All knowledge conditions share the same 1 500-token budget; only the background block differs.
-
-### The neuro-symbolic pipeline (N1P2)
+In SlotQuery the LLM only chooses among candidate concepts; the reasoner decides:
 
 ```mermaid
 sequenceDiagram
     participant Q as Question
     participant L as Linker
-    participant M as LLM (JSON-constrained)
+    participant M as LLM (JSON schema)
     participant R as ASP reasoner
-    Q->>L: "Is it true that a blackmail is violent?"
-    L->>M: candidate subjects, events, objects (FunGramKB concepts)
-    M->>R: {subject: +BLACKMAIL_00, event: +BE_01, object: +VIOLENT_00}
-    R->>R: closure: BLACKMAIL IS-A CORRUPTION IS-A PROPERTY_CRIME
-    R-->>Q: "no" + proof (PROPERTY_CRIME_00/e2, strict)
+    Q->>L: Is it true that a blackmail is violent?
+    L->>M: candidate subjects, events and objects
+    M->>R: subject +BLACKMAIL_00, event +BE_01, object +VIOLENT_00
+    R->>R: Blackmail IS-A Corruption IS-A Property crime
+    R-->>Q: no, by strict postulate e2 of +PROPERTY_CRIME_00
 ```
 
-The LLM only fills four slots; the reasoner decides, using an open-world rule (*undetermined* when the knowledge
-base says nothing). Its weak point is translating free paraphrases, which N1P3 largely repairs.
+If the query cannot be validated, the system falls back to the answer of Postulates (39 OLMo items in the main study).
+
+## The FGKB-Reason benchmark
+
+```mermaid
+flowchart LR
+    EX["FunGramKB export<br/>+ added concepts"] --> J["Canonical KB"]
+    J --> F["Facts<br/>IS-A, strict, defeasible"]
+    F --> R["ASP reasoner"]
+    J --> G["Question templates<br/>EN / ES"]
+    R -->|reference answers<br/>and derivations| B["FGKB-Reason"]
+    G --> B
+    B --> W["Rewordings and<br/>free paraphrases"]
+```
+
+| Block | Items | What it tests |
+|---|:---:|---|
+| Real inheritance | 208 | properties inherited through 1–5 IS-A steps |
+| Novel concepts | 244 | invented concepts defined in the question |
+| Exceptions | 231 | defaults overridden by more specific information |
+| Counterfactuals | 155 | premises that contradict the knowledge base |
+| Ablation | 214 | the supporting postulate has been removed |
+| Undetermined | 221 | properties the knowledge base does not settle |
+| One-step control | 211 | one-step questions that should be easy |
+
+- **Reference answers come from the reasoner, not from an LLM.** Each *yes* or *no* is stored with its derivation.
+- **Bilingual twins.** The English and Spanish versions of an item share a cluster and are analysed together.
+- **Balanced by queried property**, so that the property does not reveal the answer. Classifiers that see only the question, with the queried
+  concept masked, reach at most .46 (English) and .50 (Spanish), against .47 for the majority answer.
+
+## Conditions
+
+| Paper | Code | What it adds | What it tests |
+|---|---|---|---|
+| NoKB | `B1` | nothing: the question only | baseline |
+| Taxonomy | `G1` | IS-A chains of the concepts | is the taxonomy enough? |
+| Postulates | `G2` | IS-A chains and verbalised postulates | does definitional knowledge help? (H1) |
+| WordNet | `G3` | WordNet knowledge about the same words | is any lexical knowledge enough? (H2) |
+| Shuffled | `G4` | postulates of other concepts | does the content matter? (H2) |
+| Dense | `R1` | verbalised postulates retrieved by similarity | does structured selection matter? (H2) |
+| FullQuery | `N1R` | the LLM writes the whole COREL query | symbolic execution |
+| SlotQuery | `N1P2` | the LLM fills four slots of the query | execution instead of prompting (H3) |
+
+The knowledge blocks share an upper limit of 1,500 tokens, but not the same length.
+
+## Scope and limitations
+
+- One domain (crime) and its upper levels, closed answers, and models of 7–8 billion parameters.
+- The questions are generated from the same knowledge base that the reasoner uses. The test with human-authored questions is small (55).
+- The authors, who develop FunGramKB, added 134 concepts and reviewed them. They disagreed on more than half of the added postulates; the main
+  conclusions hold without the disputed items.
+- The reasoner covers the taxonomic inheritance fragment of FunGramKB over a simplified form of its postulates.
 
 ---
 
@@ -125,10 +190,10 @@ src/fgkb_llm/
   controls/    G3 WordNet knowledge, G4 corrupted knowledge base
   bench/       FGKB-Reason generator, concept splits, contrast subset, wordings W2/W3
   conditions/  prompt builder and ablation switches
-  pipeline/    neuro-symbolic pipelines N1R / N1P2 / N1P3
+  pipeline/    neuro-symbolic pipelines (FullQuery, SlotQuery)
   llm/         backends: mock, OpenAI-compatible (vLLM server), vLLM offline, transformers
   eval/, analysis/   parsing, metrics, bootstrap, McNemar, Holm, kappa, LaTeX tables
-configs/       experiment configs (main_*.yaml = preregistered main study; exploratory/ = later runs)
+configs/       experiment configs (main_*.yaml = main study; exploratory/ = later runs)
 data/          released benchmark, model predictions, analysis outputs and authored concepts
 scripts/       conversion, benchmark, run and analysis scripts (catalogue: docs/CATALOGO_SCRIPTS.md)
 docs/          analysis plan + amendments, reports, expert-review sheets, data format
@@ -160,25 +225,29 @@ flowchart LR
 # 1. FunGramKB export (not distributed here) in data/raw/  ->  canonical knowledge base
 python scripts/convert_export.py --extension data/extension/core_extension.json \
     --extension data/extension/lexicon_stubs.json --out data/processed/fungramkb.json
-# 2-3. benchmark (fixed hash seed) and offline validation (gold re-derivation, artefact tests, power)
+# 2-3. benchmark (the paper uses the released file, not a new one) and offline validation (gold re-derivation, artefact tests, power)
 python scripts/make_main_bench.py --kb data/processed/fungramkb.json --out data/processed/fgkb_reason_main.jsonl
 python scripts/validate_offline.py --bench data/processed/fgkb_reason_main.jsonl \
     --kb data/processed/fungramkb.json --out results/validation_main.json --report docs/validation_report.md
 # 4. models on a GPU server (DGX Spark in the paper): scripts/spark_main_up.sh
-# 5-6. runs + preregistered analysis (Windows client; resumable)
+# 5-6. runs + prespecified analysis (Windows client; resumable)
 powershell -ExecutionPolicy Bypass -File scripts\run_main_windows.ps1
 ```
 
 Each run writes a manifest with the SHA-256 of the knowledge base, benchmark, configuration and code. The analysis
 plan was frozen at git tag `prereg-v1` (`docs/analysis_plan.md`); later changes are listed in
-`docs/analysis_plan_amendments.md`. The main study ran at tag `main-run-v1`.
+`docs/analysis_plan_amendments.md`. The main study ran at tag `main-run-v1`; check it out to rebuild the
+prompts of the paper, because later commits verbalise some postulates differently (see
+[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md)). The plan was not deposited in an external registry, so the paper calls these
+analyses *prespecified*.
 
 | Analysis | Script |
 |---|---|
-| H1–H3, sensitivity S1/S2/S5, diagnostics | `scripts/main_analysis.py` |
+| H1–H3, prespecified sensitivity analyses, diagnostics | `scripts/main_analysis.py` |
 | Mixed-effects models (lme4) | `scripts/main_glmm.R` |
 | Robustness to wording (W1/W2/W3) | `scripts/wording_analysis.py` |
-| Ablations S3/S4 | `scripts/ablation_analysis.py` |
+| Component ablations | `scripts/ablation_analysis.py`, `scripts/exploratory/ablations_three_models.py` |
+| Exploratory analyses | `scripts/exploratory/` |
 | Expert reviews and NLG audit | `scripts/make_review_sheet.py`, `scripts/make_nlg_audit_sheet.py`, `scripts/nlg_sensitivity.py` |
 | Contamination check (OLMo training data) | `scripts/contamination_check.py` |
 | Paper tables | `scripts/paper_tables.py` |
@@ -186,8 +255,7 @@ plan was frozen at git tag `prereg-v1` (`docs/analysis_plan.md`); later changes 
 ## Benchmark versions
 
 * **v1.0** — the benchmark evaluated in the paper: `data/benchmark/fgkb_reason_main_v1.0.jsonl.gz`.
-* **v1.1** — corrected verbalisation (COREL indefinite `i`, light-verb collocations, preferred lemmas):
-  `convert_export.py --lexicon-fixes data/extension/lexicon_fixes_v1_1.json`, then `make_main_bench.py`.
+* **v1.1** — corrected verbalisation, in preparation. The approved lexicon fixes are in `data/extension/lexicon_fixes_v1_1.json`.
 
 ## Data availability
 
@@ -204,8 +272,7 @@ from the FunGramKB project at <https://fungramkb.ucam.edu>. Concepts authored fo
 
 ## Citation
 
-The paper is under review; this section will point to it once it is published. Until then, please cite the
-software archive, [doi:10.5281/zenodo.23271854](https://doi.org/10.5281/zenodo.23271854) — GitHub's *Cite this
+This section will point to the paper once it is published. Until then, please cite the archive, [doi:10.5281/zenodo.23271854](https://doi.org/10.5281/zenodo.23271854) — GitHub's *Cite this
 repository* button gives the full reference from `CITATION.cff`.
 
 ## Licence
