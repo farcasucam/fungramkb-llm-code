@@ -109,19 +109,38 @@ def build(kb_path: str, bench: str, out: str):
           f"{sum(1 for x in rows if x['items'])}")
 
 
-def summarise(path: str):
+def _load(path: str) -> list[dict]:
     from openpyxl import load_workbook
 
     ws = load_workbook(path, read_only=True)["concepts"]
     rows = list(ws.iter_rows(values_only=True))
     head = list(rows[0])
-    data = [dict(zip(head, r)) for r in rows[1:]]
+    return [dict(zip(head, r)) for r in rows[1:] if r[0]]
+
+
+def summarise(path: str, second: str | None = None):
+    data = _load(path)
     for col in REVIEW_COLS[:3]:
         vals = [str(d[col]).strip() for d in data if d[col] not in (None, "")]
         ok = sum(v == "1" for v in vals)
         print(f"{col}: {ok}/{len(vals)} approved ({100 * ok / max(1, len(vals)):.1f} %), {len(data) - len(vals)} blank")
     weighted = sum(d["items"] or 0 for d in data if str(d[REVIEW_COLS[1]]).strip() == "0")
     print(f"test items using a concept whose postulate was rejected: {weighted} (concept-item uses)")
+    rejected = [d["concept"] for d in data if "0" in {str(d[c]).strip() for c in REVIEW_COLS[:3]}]
+    print("concepts with a 0 in any column:", ", ".join(rejected) or "none")
+    if second:
+        from sklearn.metrics import cohen_kappa_score
+
+        other = {d["concept"]: d for d in _load(second)}
+        for col in REVIEW_COLS[:3]:
+            pairs = [(str(d[col]).strip(), str(other[d["concept"]][col]).strip()) for d in data
+                     if d["concept"] in other and str(d[col]).strip() in ("0", "1")
+                     and str(other[d["concept"]][col]).strip() in ("0", "1")]
+            if len(pairs) >= 5:
+                x, y = zip(*pairs)
+                agree = sum(p == q for p, q in pairs) / len(pairs)
+                k = cohen_kappa_score(x, y) if len(set(x) | set(y)) > 1 else float("nan")
+                print(f"{col}: agreement {100 * agree:.1f} %, Cohen's kappa {k:.2f} (n={len(pairs)})")
 
 
 def main(argv=None):
@@ -130,9 +149,10 @@ def main(argv=None):
     ap.add_argument("--bench", default="data/processed/fgkb_reason_main.jsonl")
     ap.add_argument("--out", default="docs/review_authored_concepts.xlsx")
     ap.add_argument("--summarise", default=None)
+    ap.add_argument("--second", default=None, help="second rater's copy, for agreement")
     a = ap.parse_args(argv)
     if a.summarise:
-        summarise(a.summarise)
+        summarise(a.summarise, a.second)
     else:
         build(a.kb, a.bench, a.out)
 

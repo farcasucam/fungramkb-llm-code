@@ -1,0 +1,13 @@
+kb: data/processed/fungramkb.json
+benchmark: data/processed/fgkb_reason_human.jsonl
+splits: [test_seen, test_unseen]
+tasks: [deep]
+budget_tokens: 1500
+conditions: [B1, G1, G2, G3, G4, R1, N1R, N1P2]
+retriever: {kind: dense, model: "intfloat/multilingual-e5-base", device: cpu}
+constrained_decoding: true
+batch_size: 128
+models:
+  - {name: olmo3-7b-instruct-bf16, kind: openai, model: "allenai/Olmo-3-7B-Instruct", base_url: "http://localhost:8002/v1", concurrency: 64, grammar_field: json_schema}
+gen: {max_tokens: 1024, temperature: 0.0, seed: 0}
+output: results/human_questions.jsonl

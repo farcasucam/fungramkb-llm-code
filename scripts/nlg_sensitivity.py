@@ -5,9 +5,14 @@ generated questions and premises. This script flags every analysis item that sho
 EN/ES twin cluster of a flagged item, and repeats the confirmatory tests (H1, H2, H2-null, H3) per model.
 
 Flag sets (cumulative):
-  agreed  -- errors both raters marked: the light verb +DO_00 rendered as "deal with" / "comerciar con",
-             "refugee" for the place +REFUGE_00, and a "many"/"muchos" quantifier absent from the queried filler.
+  agreed  -- verified errors: the light verb +DO_00 rendered as "deal with" / "comerciar con", "refugee" for the
+             place +REFUGE_00 (both raters), and the COREL indefinite singular 'i' rendered as "many" / "muchos"
+             (rater 2; confirmed by the FunGramKB author: 'i' is "a/an" / "un/una").
   strict  -- agreed + the generic "something"/"algo" used for intermediate entities (rater 2 only).
+
+The quantifiers "many damages" (m) and "2 organizations" that rater 2 also marked are in the source postulates (e.g.
++WEAPON_OF_MASS_DESTRUCTION_00: (x4: m +DAMAGE_01)); the audit sheet's "queried predication" column omitted
+quantifiers. They are not flagged.
 
     python scripts/nlg_sensitivity.py --results results/main.jsonl results/main_n1p3.jsonl \\
         --out results/nlg_sensitivity.json --report docs/nlg_sensitivity_report.md
@@ -28,7 +33,6 @@ from main_analysis import _paired, analysis_items, confirmatory, load_rows
 
 DO_LIGHT = re.compile(r"\bdeals? with\b|\bdealt with\b|\bdealing with\b|\bcomerci\w* con\b", re.IGNORECASE)
 REFUGEE = re.compile(r"\brefugees?\b", re.IGNORECASE)
-MANY = re.compile(r"\bmany\b|\bmuch[oa]s\b", re.IGNORECASE)
 SOMETHING = re.compile(r"\bsomething\b|\balgo\b", re.IGNORECASE)
 
 
@@ -36,36 +40,62 @@ def _text(item) -> str:
     return " ".join(x for x in (item.question, item.premise, item.hypothesis) if x)
 
 
-def _spurious_many(item) -> bool:
-    if not MANY.search(_text(item)):
-        return False
-    prop = item.meta.get("prop") or []
-    filler = str(prop[3]) if len(prop) > 3 else ""
-    return not re.search(r"(^|[\s(^&|])m\s", filler)
+def _concepts(item) -> set[str]:
+    used = set(item.focus_concepts) | {str(p) for p in item.meta.get("prop") or []}
+    for f in item.meta.get("required_facts") or []:
+        used |= set(re.findall(r"[+$#][A-Z0-9_]+", f))
+    return used
 
 
-def flags(item) -> set[str]:
+I_FILLER = re.compile(r"\(x\d+:\s*i\s+([+$][A-Z0-9_]+)\)")
+
+
+def i_as_many(item, kb) -> bool:
+    """The v1.0 NLG rendered the COREL indefinite singular 'i' as 'many'/'muchos' ("thought by many humans" for
+    (x3: i +HUMAN_00)). Flag items whose text has 'many <filler>' for a filler quantified with 'i' in a postulate
+    of the item's concepts, their ancestors or the item's KB patch."""
+    from fgkb_llm.corel.nlg import _en_plural, _es_plural
+
+    owners = {c for c in _concepts(item) if c in kb.concepts}
+    owners |= {a for c in list(owners) for a in kb.ancestors(c)}
+    texts = [kb.concepts[c].meaning_postulate or "" for c in owners]
+    patch = (item.meta or {}).get("kb_patch") or {}
+    texts += [str(v.get("meaning_postulate") or "") for v in (patch.get("concepts") or {}).values()
+              if isinstance(v, dict)]
+    t = _text(item).lower()
+    for x in {m for txt in texts for m in I_FILLER.findall(txt)}:
+        if item.lang == "en" and f"many {_en_plural(kb.label(x, 'en'))}".lower() in t:
+            return True
+        if item.lang == "es" and any(f"{q} {_es_plural(kb.label(x, 'es'))}".lower() in t for q in ("muchos", "muchas")):
+            return True
+    return False
+
+
+def flags(item, kb=None) -> set[str]:
     t, out = _text(item), set()
+    if kb is not None and i_as_many(item, kb):
+        out.add("i_as_many")
     if DO_LIGHT.search(t):
         out.add("do_light")
-    if REFUGEE.search(t):
+    if REFUGEE.search(t) and "+REFUGE_00" in _concepts(item):  # not the person +REFUGEE_00
         out.add("refugee")
-    if _spurious_many(item):
-        out.add("spurious_many")
     if SOMETHING.search(t):
         out.add("something")
     return out
 
 
-SETS = {"agreed": {"do_light", "refugee", "spurious_many"},
-        "strict": {"do_light", "refugee", "spurious_many", "something"}}
+SETS = {"agreed": {"do_light", "refugee", "i_as_many"},
+        "strict": {"do_light", "refugee", "i_as_many", "something"}}
 
 
-def run(results, bench):
+def run(results, bench, kb_path="data/processed/fungramkb.json"):
     items = analysis_items(bench)
     rows = load_rows(results)
     cluster = {i.id: i.pair_id or i.id for i in items}
-    fl = {i.id: flags(i) for i in items}
+    from fgkb_llm.kb.loaders import load_json
+
+    kb = load_json(kb_path)
+    fl = {i.id: flags(i, kb) for i in items}
     out = {"n_items": len(items), "n_clusters": len(set(cluster.values())),
            "flag_counts": {k: sum(k in f for f in fl.values()) for k in SETS["strict"]}, "sets": {}}
     for name, keys in SETS.items():

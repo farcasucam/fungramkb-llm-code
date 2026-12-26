@@ -1,0 +1,5 @@
+# Released data: keep the bytes that the checksums describe
+data/benchmark/** -text
+data/predictions/** -text
+data/analysis/** -text
+data/SHA256SUMS -text

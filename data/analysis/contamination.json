@@ -1,0 +1,3179 @@
+{
+ "indexes": [
+  "v4_olmo-mix-1124_llama",
+  "v4_dolma-v1_7_llama",
+  "v4_dclm-baseline_llama",
+  "v4_olmo-2-0325-32b-instruct_llama"
+ ],
+ "n_concepts": 218,
+ "query_errors": 53,
+ "hits": {
+  "resource": {
+   "FunGramKB": {
+    "v4_olmo-mix-1124_llama": 803,
+    "v4_dolma-v1_7_llama": 471,
+    "v4_dclm-baseline_llama": 705,
+    "v4_olmo-2-0325-32b-instruct_llama": 803
+   },
+   "Functional Grammar Knowledge Base": {
+    "v4_olmo-mix-1124_llama": 4,
+    "v4_dolma-v1_7_llama": 6,
+    "v4_dclm-baseline_llama": 4,
+    "v4_olmo-2-0325-32b-instruct_llama": 4
+   },
+   "Conceptual Representation Language": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "COREL meaning postulate": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "meaning postulate": {
+    "v4_olmo-mix-1124_llama": 1624,
+    "v4_dolma-v1_7_llama": 407,
+    "v4_dclm-baseline_llama": 1489,
+    "v4_olmo-2-0325-32b-instruct_llama": 1632
+   },
+   "Lexical Constructional Model": {
+    "v4_olmo-mix-1124_llama": 260,
+    "v4_dolma-v1_7_llama": 1547,
+    "v4_dclm-baseline_llama": 239,
+    "v4_olmo-2-0325-32b-instruct_llama": 260
+   },
+   "Cognicon": {
+    "v4_olmo-mix-1124_llama": 22,
+    "v4_dolma-v1_7_llama": 46,
+    "v4_dclm-baseline_llama": 14,
+    "v4_olmo-2-0325-32b-instruct_llama": 22
+   },
+   "Onomasticon": {
+    "v4_olmo-mix-1124_llama": 19713,
+    "v4_dolma-v1_7_llama": 7796,
+    "v4_dclm-baseline_llama": 19543,
+    "v4_olmo-2-0325-32b-instruct_llama": 19733
+   },
+   "+HUMAN_00": {
+    "v4_olmo-mix-1124_llama": 2,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": 1,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+BE_00": {
+    "v4_olmo-mix-1124_llama": 2,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": 1,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "(x1)Theme": {
+    "v4_olmo-mix-1124_llama": 7,
+    "v4_dolma-v1_7_llama": 3,
+    "v4_dclm-baseline_llama": 5,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   }
+  },
+  "concept_id": {
+   "$AMPHETAMINE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "$CANNABIS_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$CAROUSEL_FRAUD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$COCAINE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$CUCKOO_SMURFING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$DECLARE_D_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$ECSTASY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$HEROIN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$KETAMINE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LAYERING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LONE_WOLF_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LSD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PHARMING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PHISHING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PROVOCATEUR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$SELF_LAUNDERING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$WATERBOARDING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ABUSER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+AGGRAVATING_CIRCUMSTANCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ALCOHOL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+AMMUNITION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ANIMAL_00": {
+    "v4_olmo-mix-1124_llama": 1,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 1
+   },
+   "+ANTHRAX_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARMY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARREST_WARRANT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARTEFACT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARTIFICIAL_AREA_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ART_THEFT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ASSASSINATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ASSASSIN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BACTERIA_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BAIL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BANDIT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BLACKMAIL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BODY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BODY_PART_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOMBER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOMB_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOOTLEGGER_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BORDER_CROSSING_POINT_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BORDER_SURVEILLANCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOTTLE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOTULISM_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BRIBERY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BUILDING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BULK_CASH_SMUGGLING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BURGLARY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+BUTTLEGGER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+CAPITAL_PUNISHMENT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+CAPTIVE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CAPTOR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CARGO_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CARTEL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_PORNOGRAPHY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_TRAFFICKING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CLOTH_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COASTGUARD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COLLUSION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMMAND_01": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMPANY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMPUTER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONSPIRACY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONSPIRATOR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONTRACT_KILLER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COPYRIGHT_INFRINGEMENT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CORPUSCULAR_00": {
+    "v4_olmo-mix-1124_llama": 1,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 1
+   },
+   "+CORRUPTION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COUNTERFEITER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COUNTRY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COURT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIME_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 2,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIMINAL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIMINAL_COURT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CUSTOMER_00": {
+    "v4_olmo-mix-1124_llama": 1,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 1,
+    "v4_olmo-2-0325-32b-instruct_llama": 1
+   },
+   "+CYBERCRIME_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CYBERCRIMINAL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CYBERTERRORIST_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEATH_SQUAD_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEFENDANT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEPRESSANT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DESIGNER_DRUG_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DRUG_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ECONOMIC_ESPIONAGE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EMBASSY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EMBEZZLER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ETHNIC_MINORITY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EVIDENCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+EXTORTIONIST_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+EXTORTION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+FANATIC_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FELONY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FORCED_LABOUR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FORGERY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FRAUDSTER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FRAUD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FUGITIVE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GANGSTER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GRENADE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GUERRILLA_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GUN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HACKER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HALLUCINOGEN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HAND_00": {
+    "v4_olmo-mix-1124_llama": 3,
+    "v4_dolma-v1_7_llama": 2,
+    "v4_dclm-baseline_llama": 1,
+    "v4_olmo-2-0325-32b-instruct_llama": 3
+   },
+   "+HATRED_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HOSTAGE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HUMAN_00": {
+    "v4_olmo-mix-1124_llama": 2,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": 1,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+HUMAN_TRAFFICKING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+IDENTITY_THEFT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ILLNESS_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+IMPRISONMENT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INCITEMENT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INFORMATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INFORMATION_OBJECT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INSIDER_TRADING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INVESTIGATOR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JEWELRY_THEFT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JUDGE_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JURY_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LAWYER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LAW_ENFORCEMENT_AGENT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIASON_OFFICER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIFE_SENTENCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIQUID_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+LOAN_SHARKING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+LOAN_SHARK_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+MAN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MARKET_MANIPULATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MARK_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MASTERMIND_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MATERIAL_WITNESS_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MINE_01": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MISSILE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLESTATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLESTER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLOTOV_COCKTAIL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MONEY_LAUNDERING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MORPHINE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORAL_EVIDENCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORGANISM_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORGANIZED_CRIME_GROUP_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORIENTED_CLUSTER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PATHOGEN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENALTY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENAL_CODE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENTITO_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PERSONAL_CRIME_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PERSONAL_DATA_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PETROL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PIMP_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PISTOL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLAINTIFF_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLANT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLAN_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POACHER_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POACHING_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POLICE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POLICE_STATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PREVARICATION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRISONER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRISON_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRODUCT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROPERTY_CRIME_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSECUTOR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSTITUTE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSTITUTION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PUBLIC_OFFICIAL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PUBLIC_PROSECUTOR_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+QUESTIONING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+QUESTION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+Q_FEVER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RACKETEERING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RECIDIVIST_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REFUGEE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REFUGE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REST_AREA_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RIFLE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ROAD_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ROOM_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SAFE_HAVEN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SARIN_GAS_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SENTENCE_02": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SKY_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SLEEPER_CELL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMALLPOX_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMUGGLER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMUGGLING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SOLDIER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SOLICITATION_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SPEECH_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+STIMULANT_00": {
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+STRAWMAN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SUICIDE_BOMBER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TARGETED_KILLING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TAX_EVADER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TAX_HAVEN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TERRORIST_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TERRORIST_GROUP_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THEFT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THIEF_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THOUGHT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TIPPING_OFF_OFFENCE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TOBACCO_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TORTURE_01": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+TOWN_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+TRAFFICKER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+TRAFFICKING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+VEHICLE_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+VICTIM_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WANTED_PERSON_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WARRANT_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WEAPON_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WEAPON_OF_MASS_DESTRUCTION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WHITE_COLLAR_CRIMINAL_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WILDLIFE_TRAFFICKING_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WITNESS_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WRIT_PETITION_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WRONGDOER_00": {
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 1,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   }
+  },
+  "postulate": {
+   "$AMPHETAMINE_00": {
+    "probe": "+(e1: +BE_00 (x1: $AMPHETAMINE_00)Theme (x2: +STIMULANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "$CANNABIS_00": {
+    "probe": "+(e1: +BE_00 (x1: $CANNABIS_00)Theme (x2: +DEPRESSANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$CAROUSEL_FRAUD_00": {
+    "probe": "+(e1: +BE_00 (x1: $CAROUSEL_FRAUD_00)Theme (x2: +FRAUD_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$COCAINE_00": {
+    "probe": "+(e1: +BE_00 (x1: $COCAINE_00)Theme (x2: +STIMULANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$CUCKOO_SMURFING_00": {
+    "probe": "+(e1: +BE_00 (x1: $CUCKOO_SMURFING_00)Theme (x2: +MONEY_LAUNDERING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$DECLARE_D_00": {
+    "probe": "+(e1: +BE_00 (x1: $DECLARE_D_00)Theme (x2: +SPEECH_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$ECSTASY_00": {
+    "probe": "+(e1: +BE_00 (x1: $ECSTASY_00)Theme (x2: +STIMULANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$HEROIN_00": {
+    "probe": "+(e1: +BE_00 (x1: $HEROIN_00)Theme (x2: +DEPRESSANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$KETAMINE_00": {
+    "probe": "+(e1: +BE_00 (x1: $KETAMINE_00)Theme (x2: +HALLUCINOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LAYERING_00": {
+    "probe": "+(e1: +BE_00 (x1: $LAYERING_00)Theme (x2: +MONEY_LAUNDERING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LONE_WOLF_00": {
+    "probe": "+(e1: +BE_00 (x1: $LONE_WOLF_00)Theme (x2: +TERRORIST_00)Referent (f1:(e2: +BE_01 (x1)Theme (x3: +ALONE_00)Attribute))Condition)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$LSD_00": {
+    "probe": "+(e1: +BE_00 (x1: $LSD_00)Theme (x2: +HALLUCINOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PHARMING_00": {
+    "probe": "+(e1: +BE_00 (x1: $PHARMING_00)Theme (x2: +CYBERCRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PHISHING_00": {
+    "probe": "+(e1: +BE_00 (x1: $PHISHING_00)Theme (x2: +CYBERCRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$PROVOCATEUR_00": {
+    "probe": "+(e1: +BE_00 (x1: $PROVOCATEUR_00)Theme (x2: +LAW_ENFORCEMENT_AGENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$SELF_LAUNDERING_00": {
+    "probe": "+(e1: +BE_00 (x1: $SELF_LAUNDERING_00)Theme (x2: +MONEY_LAUNDERING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "$WATERBOARDING_00": {
+    "probe": "+(e1: +BE_00 (x1: $WATERBOARDING_00)Theme (x2: +TORTURE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ABUSER_00": {
+    "probe": "+(e1: +BE_00 (x1: +ABUSER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+AGGRAVATING_CIRCUMSTANCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +AGGRAVATING_CIRCUMSTANCE_00)Theme (x2:+STATE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ALCOHOL_00": {
+    "probe": "+(e1: +BE_00 (x1: +ALCOHOL_00)Theme (x2: +LIQUID_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+AMMUNITION_00": {
+    "probe": "+(e1: +BE_00 (x1: +AMMUNITION_00)Theme (x2: +BULLET_00 ^ +SHELL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ANIMAL_00": {
+    "probe": "+(e1: +BE_00 (x1: +ANIMAL_00)Theme (x2: +ORGANISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ANTHRAX_00": {
+    "probe": "+(e1: +BE_00 (x1: +ANTHRAX_00)Theme (x2: +PATHOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARMY_00": {
+    "probe": "+(e1: +BE_00 (x1: +ARMY_00)Theme (x2: +GROUP_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARREST_WARRANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +ARREST_WARRANT_00)Theme (x2: +WARRANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARTEFACT_00": {
+    "probe": "+(e1: +BE_00 (x1: +ARTEFACT_00)Theme (x2: +ARTIFICIAL_OBJECT_00 & +CORPUSCULAR_00 & +SOLID_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ARTIFICIAL_AREA_00": {
+    "probe": "+(e1: +BE_00 (x1: +ARTIFICIAL_AREA_00)Theme (x2: +PLACE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ART_THEFT_00": {
+    "probe": "+(e1: +BE_00 (x1: +ART_THEFT_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ASSASSINATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +ASSASSINATION_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ASSASSIN_00": {
+    "probe": "+(e1: +BE_00 (x1: +ASSASSIN_00)Theme (x2: +TERRORIST_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BACTERIA_00": {
+    "probe": "+(e1: +BE_00 (x1: +BACTERIA_00)Theme (x2: +ORGANISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BAIL_00": {
+    "probe": "+(e1: +BE_00 (x1: +BAIL_00)Theme (x2: +VALUE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BANDIT_00": {
+    "probe": "+(e1: +BE_00 (x1: +BANDIT_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BLACKMAIL_00": {
+    "probe": "+(e1: +BE_00 (x1: +BLACKMAIL_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BODY_00": {
+    "probe": "+(e1: +BE_02 (x1)Theme (x2: +ORGANISM_00)Location)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BODY_PART_00": {
+    "probe": "+(e1: +BE_02 (x1)Theme (x2: +BODY_00)Location (f1: +IN_00)Position)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOMBER_00": {
+    "probe": "+(e1: +BE_00 (x1:+BOMBER_00)Theme (x2: +TERRORIST_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOMB_00": {
+    "probe": "+(e1: +BE_00 (x1: +BOMB_00)Theme (x2: +WEAPON_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOOTLEGGER_00": {
+    "probe": "+(e1: +BE_00 (x1: +BOOTLEGGER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BORDER_CROSSING_POINT_00": {
+    "probe": "+(e1: +BE_00 (x1: +BORDER_CROSSING_POINT_00)Theme(x2:+POLICE_STATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BORDER_SURVEILLANCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +BORDER_SURVEILLANCE_00)Theme (x2: +LAW_ENFORCEMENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOTTLE_00": {
+    "probe": "+(e1: +BE_00 (x1: +BOTTLE_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BOTULISM_00": {
+    "probe": "+(e1: +BE_00 (x1: +BOTULISM_00)Theme (x2: +PATHOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BRIBERY_00": {
+    "probe": "+(e1: +BE_00 (x1: +BRIBERY_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BUILDING_00": {
+    "probe": "+(e1: +BE_00 (x1: +BUILDING_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BULK_CASH_SMUGGLING_00": {
+    "probe": "+(e1: +BE_00 (x1: +BULK_CASH_SMUGGLING_00)Theme (x2: +SMUGGLING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+BURGLARY_00": {
+    "probe": "+(e1: +BE_00 (x1: +BURGLARY_00)Theme (x2: +THEFT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+CAPITAL_PUNISHMENT_00": {
+    "probe": "+(e1: +BE_00 (x1: +CAPITAL_PUNISHMENT_00)Theme (x2: +SENTENCE_02)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+CAPTIVE_00": {
+    "probe": "+(e1: +BE_00 (x1: +CAPTIVE_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CAPTOR_00": {
+    "probe": "+(e1: +BE_00 (x1: +CAPTOR_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CARGO_00": {
+    "probe": "+(e1: +BE_00 (x1: +CARGO_00)Theme (x2: +PRODUCT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CARTEL_00": {
+    "probe": "+((e1: +BE_00 (x1: +CARTEL_00)Theme (x2: +ORGANIZATION_00)Referent) (e2: +DO_00 (x2)Theme (x3: +CRIME_00)Referent))",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_00": {
+    "probe": "+(e1: +BE_00 (x1: +CHILD_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_PORNOGRAPHY_00": {
+    "probe": "+(e1: +BE_00 (x1: +CHILD_PORNOGRAPHY_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CHILD_TRAFFICKING_00": {
+    "probe": "+(e1: +BE_00 (x1: +CHILD_TRAFFICKING_00)Theme (x2: +HUMAN_TRAFFICKING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CLOTH_00": {
+    "probe": "+(e1: +BE_00 (x1: +CLOTH_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COASTGUARD_00": {
+    "probe": "+(e1: +BE_00(x1:+COASTGUARD_00)Theme(x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COLLUSION_00": {
+    "probe": "+(e1: +BE_00 (x1: +COLLUSION_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMMAND_01": {
+    "probe": "+(e1: +BE_00 (x1: +COMMAND_01)Theme (x2: +MESSAGE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMPANY_00": {
+    "probe": "+(e1: +BE_00 (x1: +COMPANY_00)Theme (x2: +GROUP_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COMPUTER_00": {
+    "probe": "+(e1: +BE_00 (x1: +COMPUTER_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONSPIRACY_00": {
+    "probe": "+(e1: +BE_00 (x1: +CONSPIRACY_00)Theme (x2: +INCHOATE_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONSPIRATOR_00": {
+    "probe": "+(e1: +BE_00 (x1: +CONSPIRATOR_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CONTRACT_KILLER_00": {
+    "probe": "+(e1: +BE_00 (x1: +CONTRACT_KILLER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COPYRIGHT_INFRINGEMENT_00": {
+    "probe": "+(e1: +BE_00 (x1: +COPYRIGHT_INFRINGEMENT_00)Theme (x2: +CYBERCRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CORPUSCULAR_00": {
+    "probe": "+(e1: +BE_01 (x1)Theme (x2: +SMALL_00)Attribute)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CORRUPTION_00": {
+    "probe": "+(e1: +BE_00 (x1: +CORRUPTION_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COUNTERFEITER_00": {
+    "probe": "+(e1: +BE_00 (x1: +COUNTERFEITER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COUNTRY_00": {
+    "probe": "+(e1: +BE_00 (x1: +COUNTRY_00)Theme (x2: +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+COURT_00": {
+    "probe": "+(e1: +BE_00 (x1: +COURT_00)Theme (x2: +ROOM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIME_00": {
+    "probe": "+(e1: +BE_00 (x1: +CRIME_00)Theme (x2: +OCCURRENCE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIMINAL_00": {
+    "probe": "+(e1: +BE_00 (x1: +CRIMINAL_00)Theme (x2: +WRONGDOER_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CRIMINAL_COURT_00": {
+    "probe": "+(e1: +BE_00 (x1: +CRIMINAL_COURT_00)Theme (x2: +COURT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CUSTOMER_00": {
+    "probe": "+(e1: +BE_00 (x1: +CUSTOMER_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CYBERCRIME_00": {
+    "probe": "+(e1: +BE_00 (x1: +CYBERCRIME_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CYBERCRIMINAL_00": {
+    "probe": "+(e1: +BE_00 (x1: +CYBERCRIMINAL_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+CYBERTERRORIST_00": {
+    "probe": "+(e1: +BE_00 (x1: +CYBERTERRORIST_00)Theme (x2: +TERRORIST_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEATH_SQUAD_00": {
+    "probe": "+(e1: +BE_00 (x1: +DEATH_SQUAD_00)Theme (x2: +TERRORIST_GROUP_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEFENDANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +DEFENDANT_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DEPRESSANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +DEPRESSANT_00)Theme (x2: +DRUG_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DESIGNER_DRUG_00": {
+    "probe": "+(e1: +BE_00 (x1: +DESIGNER_DRUG_00)Theme (x2: +DRUG_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+DRUG_00": {
+    "probe": "+(e1: +BE_00 (x1: +DRUG_00)Theme (x2: +SOLID_00 ^ +LIQUID_00 ^ +GAS_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ECONOMIC_ESPIONAGE_00": {
+    "probe": "+(e1: +BE_00 (x1: +ECONOMIC_ESPIONAGE_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EMBASSY_00": {
+    "probe": "+(e1: +BE_00 (x1: +EMBASSY_00)Theme (x2: +BUILDING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EMBEZZLER_00": {
+    "probe": "+(e1: +BE_00 (x1: +EMBEZZLER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ETHNIC_MINORITY_00": {
+    "probe": "+(e1: +BE_00 (x1: +ETHNIC_MINORITY_00)Theme (x2: +PEOPLE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+EVIDENCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +EVIDENCE_00)Theme (x2: +INFORMATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+EXTORTIONIST_00": {
+    "probe": "+(e1: +BE_00 (x1: +EXTORTIONIST_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+EXTORTION_00": {
+    "probe": "+(e1: +BE_00 (x1: +EXTORTION_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FANATIC_00": {
+    "probe": "+(e1: +BE_00 (x1: +FANATIC_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FELONY_00": {
+    "probe": "+(e1: +BE_00 (x1: +FELONY_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FORCED_LABOUR_00": {
+    "probe": "+(e1: +BE_00 (x1: +FORCED_LABOUR_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FORGERY_00": {
+    "probe": "+(e1: +BE_00 (x1: +FORGERY_00)Theme (x2: +FRAUD_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FRAUDSTER_00": {
+    "probe": "+(e1: +BE_00 (x1: +FRAUDSTER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FRAUD_00": {
+    "probe": "+(e1: +BE_00 (x1: +FRAUD_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+FUGITIVE_00": {
+    "probe": "+(e1: +BE_00 (x1: +FUGITIVE_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GANGSTER_00": {
+    "probe": "+(e1: +BE_00 (x1: +GANGSTER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GRENADE_00": {
+    "probe": "+(e1: +BE_00 (x1: +GRENADE_00)Theme (x2: +BOMB_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GUERRILLA_00": {
+    "probe": "+(e1: +BE_00 (x1: +GUERRILLA_00)Theme (x2: +TERRORIST_GROUP_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+GUN_00": {
+    "probe": "+(e1: +BE_00 (x1: +GUN_00)Theme (x2: +WEAPON_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HACKER_00": {
+    "probe": "+(e1: +BE_00 (x1: +HACKER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HALLUCINOGEN_00": {
+    "probe": "+(e1: +BE_00 (x1: +HALLUCINOGEN_00)Theme (x2: +DRUG_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HAND_00": {
+    "probe": "+(e1: +BE_00 (x1: +HAND_00)Theme (x2: +BODY_PART_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HATRED_00": {
+    "probe": "+(e1: +FEEL_00 (x2)Agent (x3: +HUMAN_00)Theme (x1)Attribute)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HOSTAGE_00": {
+    "probe": "+(e1: +BE_00 (x1: +HOSTAGE_00)Theme (x2: +VICTIM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HUMAN_00": {
+    "probe": "+(e1: +BE_00 (x1: +HUMAN_00)Theme (x2: +ORGANISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+HUMAN_TRAFFICKING_00": {
+    "probe": "+(e1: +BE_00 (x1: +HUMAN_TRAFFICKING_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+IDENTITY_THEFT_00": {
+    "probe": "+(e1: +BE_00 (x1: +IDENTITY_THEFT_00)Theme (x2: +THEFT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ILLNESS_00": {
+    "probe": "+(e1: +AFFECT_00 (x1)Theme (x2: +ORGANISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+IMPRISONMENT_00": {
+    "probe": "+(e1: +BE_00 (x1: +IMPRISONMENT_00)Theme (x2: +SENTENCE_02)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INCITEMENT_00": {
+    "probe": "+(e1: +BE_00 (x1: +INCITEMENT_00)Theme (x2: +INCHOATE_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INFORMATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +INFORMATION_00)Theme (x2: +THOUGHT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INFORMATION_OBJECT_00": {
+    "probe": "+(e1: +COMPRISE_00 (x1: +INFORMATION_OBJECT_00)Theme (x2: +INFORMATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INSIDER_TRADING_00": {
+    "probe": "+(e1: +BE_00 (x1: +INSIDER_TRADING_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+INVESTIGATOR_00": {
+    "probe": "+(e1: +BE_00 (x1: +INVESTIGATOR_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JEWELRY_THEFT_00": {
+    "probe": "+(e1: +BE_00 (x1: +JEWELRY_THEFT_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JUDGE_00": {
+    "probe": "+(e1: +BE_00 (x1: +JUDGE_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+JURY_00": {
+    "probe": "+(e1: +BE_00 (x1: +JURY_00)Theme (x2: +ORGANIZATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LAWYER_00": {
+    "probe": "+(e1: +BE_00 (x1: +LAWYER_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LAW_ENFORCEMENT_AGENT_00": {
+    "probe": "+(e1: +BE_00 (x1: +LAW_ENFORCEMENT_AGENT_00)Theme (x2: +WORKER_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIASON_OFFICER_00": {
+    "probe": "+(e1: +BE_00 (x1: +LIASON_OFFICER_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIFE_SENTENCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +LIFE_SENTENCE_00)Theme (x2: +SENTENCE_02)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+LIQUID_00": {
+    "probe": "+(e1: +BE_00 (x1: +LIQUID_00)Theme (x2: +SUBSTANCE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+LOAN_SHARKING_00": {
+    "probe": "+(e1: +BE_00 (x1: +LOAN_SHARKING_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+LOAN_SHARK_00": {
+    "probe": "+(e1: +BE_00 (x1: +LOAN_SHARK_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MAN_00": {
+    "probe": "+(e1: +BE_00 (x1: +MAN_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MARK_00": {
+    "probe": "+(e1: +BE_02 (x1)Theme (x2: +SURFACE_00)Location (f1: +ON_00)Position)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MASTERMIND_00": {
+    "probe": "+(e1: +BE_00 (x1: +MASTERMIND_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MATERIAL_WITNESS_00": {
+    "probe": "+(e1: +BE_00 (x1: +MATERIAL_WITNESS_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MINE_01": {
+    "probe": "+(e1: +BE_00 (x1: +MINE_01)Theme (x2: +BOMB_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MISSILE_00": {
+    "probe": "+(e1: +BE_00 (x1: +MISSILE_00)Theme (x2: +WEAPON_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLESTATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +MOLESTATION_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLESTER_00": {
+    "probe": "+(e1: +BE_00 (x1: +MOLESTER_00)Theme (x2:+HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MOLOTOV_COCKTAIL_00": {
+    "probe": "+(e1: +BE_00 (x1: +MOLOTOV_COCKTAIL_00)Theme (x2: +BOMB_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MONEY_LAUNDERING_00": {
+    "probe": "+(e1: +BE_00 (x1: +MONEY_LAUNDERING_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+MORPHINE_00": {
+    "probe": "+(e1: +BE_00 (x1: +MORPHINE_00)Theme (x2: +DEPRESSANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORAL_EVIDENCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +ORAL_EVIDENCE_00)Theme (x2: +SPEECH_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORGANISM_00": {
+    "probe": "*(e1: +EXIST_00 (x1)Theme (f1: +LONG_00)Duration)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORGANIZED_CRIME_GROUP_00": {
+    "probe": "+(e1: +BE_00 (x1: +ORGANIZED_CRIME_GROUP_00)Theme (x2: +ORGANIZATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ORIENTED_CLUSTER_00": {
+    "probe": "*((e1: +HAVE_00 (x1: +ORIENTED_CLUSTER_00)Theme (x2: s +GROUP_00)Referent) (e2: +DO_00 (x1)Theme (x3: +CRIME_00)Referent))",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PATHOGEN_00": {
+    "probe": "+(e1: +BE_00 (x1: +PATHOGEN_00)Theme (x2: +SUBSTANCE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENALTY_00": {
+    "probe": "+(e1: +BE_00 (x1: +PENALTY_00)Theme (x2: +PUNISHMENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENAL_CODE_00": {
+    "probe": "+(e1: +BE_00 (x1: +PENAL_CODE_00)Theme (x2: +BOOK_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PENTITO_00": {
+    "probe": "+(e1: +BE_00 (x1: +PENTITO_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PERSONAL_CRIME_00": {
+    "probe": "+(e1: +BE_00 (x1: +PERSONAL_CRIME_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PERSONAL_DATA_00": {
+    "probe": "+(e1: +BE_00 (x1: +PERSONAL_DATA_00)Theme (x2: +INFORMATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PETROL_00": {
+    "probe": "+(e1: +BE_00 (x1: +PETROL_00)Theme (x2: +LIQUID_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PIMP_00": {
+    "probe": "+(e1: +BE_00 (x1: +PIMP_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PISTOL_00": {
+    "probe": "+(e1: +BE_00 (x1: +PISTOL_00)Theme (x2: +GUN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLAINTIFF_00": {
+    "probe": "+(e1: +BE_00 (x1: +PLAINTIFF_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +PLANT_00)Theme (x2: +ORGANISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PLAN_00": {
+    "probe": "+(e1: +THINK_00 (x2: +HUMAN_00)Theme (x1)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POACHER_00": {
+    "probe": "+(e1: +BE_00 (x1: +POACHER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POACHING_00": {
+    "probe": "+(e1: +BE_00 (x1: +POACHING_00)Theme (x2: +WILDLIFE_TRAFFICKING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POLICE_00": {
+    "probe": "+(e1: +BE_00 (x1: +POLICE_00)Theme (x2: +ORGANIZATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+POLICE_STATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +POLICE_STATION_00)Theme (x2: +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PREVARICATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +PREVARICATION_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRISONER_00": {
+    "probe": "+(e1: +BE_00 (x1: +PRISONER_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRISON_00": {
+    "probe": "+(e1: +BE_00 (x1: +PRISON_00)Theme (x2: +DWELLING_00 | +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PRODUCT_00": {
+    "probe": "+(e1: +BE_00 (x1: +PRODUCT_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROPERTY_CRIME_00": {
+    "probe": "+(e1: +BE_00 (x1:+PROPERTY_CRIME_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSECUTOR_00": {
+    "probe": "+(e1: +BE_00 (x1: +PROSECUTOR_00)Theme (x2: +LAWYER_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSTITUTE_00": {
+    "probe": "+(e1: +BE_00 (x1: +PROSTITUTE_00)Theme (x2: +WOMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PROSTITUTION_00": {
+    "probe": "+(e1: +BE_00 (x1: +PROSTITUTION_00)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PUBLIC_OFFICIAL_00": {
+    "probe": "+(e1: +BE_00 (x1: +PUBLIC_OFFICIAL_00)Theme (x2: +WORKER_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+PUBLIC_PROSECUTOR_00": {
+    "probe": "+(e1: +BE_00 (x1: +PUBLIC_PROSECUTOR_00)Theme (x2: +PROSECUTOR_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+QUESTIONING_00": {
+    "probe": "+(e1: +BE_00 (x1: +QUESTIONING_00)Theme (x2: +SPEECH_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+QUESTION_00": {
+    "probe": "+(e1: +SAY_00 (x2: +HUMAN_00)Theme (x1)Referent (x3: +HUMAN_00)Goal (f1: (e2: +KNOW_00 (x2)Theme (x4: +INFORMATION_00)Referent))Purpose)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+Q_FEVER_00": {
+    "probe": "+(e1: +BE_00 (x1: +Q_FEVER_00)Theme (x2: +PATHOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RACKETEERING_00": {
+    "probe": "+(e1: +BE_00 (x1: +RACKETEERING_00)Theme (x2: +CORRUPTION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RECIDIVIST_00": {
+    "probe": "+(e1: +BE_00 (x1: +RECIDIVIST_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REFUGEE_00": {
+    "probe": "+(e1: +BE_00 (x1: +REFUGEE_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REFUGE_00": {
+    "probe": "+(e1: +BE_00 (x1: +REFUGE_00)Theme (x2: +PLACE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+REST_AREA_00": {
+    "probe": "+(e1: +BE_00 (x1: +REST_AREA_00)Theme (x2: +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+RIFLE_00": {
+    "probe": "+(e1: +BE_00 (x1: +RIFLE_00)Theme (x2: +GUN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ROAD_00": {
+    "probe": "+(e1: +BE_00 (x1: +ROAD_00)Theme (x2: +PLACE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+ROOM_00": {
+    "probe": "+(e1: +BE_00 (x1: +ROOM_00)Theme (x2: +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SAFE_HAVEN_00": {
+    "probe": "+(e1: +BE_00 (x1: +SAFE_HAVEN_00)Theme (x2: +ARTIFICIAL_AREA_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SARIN_GAS_00": {
+    "probe": "+(e1: +BE_00 (x1: +SARIN_GAS_00)Theme (x2: +CHEMICAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SENTENCE_02": {
+    "probe": "+(e1: +BE_00 (x1: +SENTENCE_02)Theme (x2: +PUNISHMENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SKY_00": {
+    "probe": "+(e1: +BE_00 (x1: +SKY_00)Theme (x2: +PLACE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SLEEPER_CELL_00": {
+    "probe": "+(e1: +BE_00 (x1: +SLEEPER_CELL_00)Theme (x2: +TERRORIST_GROUP_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMALLPOX_00": {
+    "probe": "+(e1: +BE_00 (x1: +SMALLPOX_00)Theme (x2: +PATHOGEN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMUGGLER_00": {
+    "probe": "+(e1: +BE_00 (x1: +SMUGGLER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SMUGGLING_00": {
+    "probe": "+(e1: +BE_00 (x1: +SMUGGLING_00)Theme (x2: +TRAFFICKING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SOLDIER_00": {
+    "probe": "+(e1: +BE_00 (x1: +SOLDIER_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SOLICITATION_00": {
+    "probe": "+(e1: +BE_00 (x1: +SOLICITATION_00)Theme (x2: +INCHOATE_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SPEECH_00": {
+    "probe": "+(e1: +BE_00 (x1: +SPEECH_00)Theme (x2: +INFORMATION_OBJECT_00)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+STIMULANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +STIMULANT_00)Theme (x2: +DRUG_00 ^ +SUBSTANCE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+STRAWMAN_00": {
+    "probe": "+(e1: +BE_00 (x1: +STRAWMAN_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+SUICIDE_BOMBER_00": {
+    "probe": "+(e1: +BE_00 (x1: +SUICIDE_BOMBER_00)Theme (x2: +TERRORIST_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TARGETED_KILLING_00": {
+    "probe": "+(e1: +BE_00 (x1: +TARGETED_KILLING_00)Theme (x2: +COUNTERTERRORISM_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TAX_EVADER_00": {
+    "probe": "+(e1: +BE_00 (x1: +TAX_EVADER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TAX_HAVEN_00": {
+    "probe": "+(e1: +BE_00 (x1: +TAX_HAVEN_00)Theme (x2: +COUNTRY_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TERRORIST_00": {
+    "probe": "+(e1: +BE_00 (x1: +TERRORIST_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TERRORIST_GROUP_00": {
+    "probe": "+(e1: +BE_00 (x1: +TERRORIST_GROUP_00)Theme (x2: +ORGANIZATION_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THEFT_00": {
+    "probe": "+(e1: +BE_00 (x1: +THEFT_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THIEF_00": {
+    "probe": "+(e1: +BE_00 (x1: +THIEF_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+THOUGHT_00": {
+    "probe": "+(e1: +THINK_00 (x2: +HUMAN_00)Theme (x1)Referent)",
+    "v4_olmo-mix-1124_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TIPPING_OFF_OFFENCE_00": {
+    "probe": "+(e1: +BE_00 (x1: +TIPPING_OFF_OFFENCE_00)Theme (x2: +CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TOBACCO_00": {
+    "probe": "+(e1: +BE_00 (x1: +TOBACCO_00)Theme (x2: +PLANT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TORTURE_01": {
+    "probe": "+(e1: +BE_00 (x1: +TORTURE_01)Theme (x2: +PERSONAL_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+TOWN_00": {
+    "probe": "+(e1: +BE_00 (x1: +TOWN_00)Theme (x2: +PLACE_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    }
+   },
+   "+TRAFFICKER_00": {
+    "probe": "+(e1: +BE_00 (x1: +TRAFFICKER_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": {
+     "error": "HTTP Error 403: Forbidden"
+    },
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+TRAFFICKING_00": {
+    "probe": "*(e1: +BE_00 (x1: +TRAFFICKING_00)Theme (x2: +PROPERTY_CRIME_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+VEHICLE_00": {
+    "probe": "+(e1: +BE_00 (x1: +VEHICLE_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+VICTIM_00": {
+    "probe": "+(e1: +BE_00 (x1: +VICTIM_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WANTED_PERSON_00": {
+    "probe": "+(e1: +BE_00 (x1: +WANTED_PERSON_00)Theme (x2: +CRIMINAL_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WARRANT_00": {
+    "probe": "+(e1: +BE_00 (x1: +WARRANT_00)Theme (x2: +DOCUMENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WEAPON_00": {
+    "probe": "+(e1: +BE_00 (x1: +WEAPON_00)Theme (x2: +ARTEFACT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WEAPON_OF_MASS_DESTRUCTION_00": {
+    "probe": "+(e1: +BE_00 (x1: +WEAPON_OF_MASS_DESTRUCTION_00)Theme (x2: +WEAPON_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WHITE_COLLAR_CRIMINAL_00": {
+    "probe": "+(e1: +BE_00 (x1: +WHITE_COLLAR_CRIMINAL_00)Theme (x2: +CRIMINAL_00)Referent (f1: (e2: n +BE_01 (x1)Theme (x3: +VIOLENT_00)Attribute))Condition)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WILDLIFE_TRAFFICKING_00": {
+    "probe": "+(e1: +BE_00 (x1: +WILDLIFE_TRAFFICKING_00)Theme (x2: +TRAFFICKING_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WITNESS_00": {
+    "probe": "+(e1: +BE_00 (x1: +WITNESS_00)Theme (x2: +HUMAN_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WRIT_PETITION_00": {
+    "probe": "+(e1: +BE_00 (x1: +WRIT_PETITION_00)Theme (x2: +DOCUMENT_00)Referent)",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   },
+   "+WRONGDOER_00": {
+    "probe": "+((e1: +BE_00 (x1: +WRONGDOER_00)Theme (x2: +HUMAN_00)Referent) (e2: +BREAK_00 (x1)Theme (x3: +LAW_00)Referent))",
+    "v4_olmo-mix-1124_llama": 0,
+    "v4_dolma-v1_7_llama": 0,
+    "v4_dclm-baseline_llama": 0,
+    "v4_olmo-2-0325-32b-instruct_llama": 0
+   }
+  }
+ },
+ "exposed_concepts": [
+  "+ANIMAL_00",
+  "+CORPUSCULAR_00",
+  "+CRIME_00",
+  "+CUSTOMER_00",
+  "+HAND_00",
+  "+HUMAN_00",
+  "+WRONGDOER_00"
+ ],
+ "n_postulates_found": 0,
+ "n_ids_found": 7,
+ "olmo_by_exposure": {
+  "B1": {
+   "exposed": [
+    0.4225352112676056,
+    213
+   ],
+   "not_exposed": [
+    0.46026750590086546,
+    1271
+   ]
+  },
+  "G2": {
+   "exposed": [
+    0.6244131455399061,
+    213
+   ],
+   "not_exposed": [
+    0.6915814319433516,
+    1271
+   ]
+  },
+  "H1 on non-exposed items": {
+   "n_items": 1271,
+   "clusters": 676,
+   "acc_a": 0.46026750590086546,
+   "acc_b": 0.6915814319433516,
+   "diff": 0.22485207100591717,
+   "ci95": [
+    0.1849112426035503,
+    0.26627218934911245
+   ],
+   "p_cluster_t": 2.232195220203273e-25,
+   "p_mcnemar_en": 2.846607678760377e-21,
+   "discordant_en": [
+    80,
+    247
+   ]
+  }
+ },
+ "n_exposed_items": 213
+}

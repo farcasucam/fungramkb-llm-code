@@ -20,8 +20,8 @@ authors:
     email: "jopepas3@upv.es"
 repository-code: "https://github.com/farcasucam/fungramkb-llm-code"
 license: Apache-2.0
-version: "1.0-paper1"
-date-released: "2026-10-10"
+version: "2.0-paper1"
+date-released: "2026-12-26"
 keywords:
   - FunGramKB
   - COREL

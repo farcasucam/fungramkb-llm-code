@@ -128,7 +128,8 @@ src/fgkb_llm/
   pipeline/    neuro-symbolic pipelines N1R / N1P2 / N1P3
   llm/         backends: mock, OpenAI-compatible (vLLM server), vLLM offline, transformers
   eval/, analysis/   parsing, metrics, bootstrap, McNemar, Holm, kappa, LaTeX tables
-configs/       experiment configs (main_*.yaml = preregistered main study)
+configs/       experiment configs (main_*.yaml = preregistered main study; exploratory/ = later runs)
+data/          released benchmark, model predictions, analysis outputs and authored concepts
 scripts/       conversion, benchmark, run and analysis scripts (catalogue: docs/CATALOGO_SCRIPTS.md)
 docs/          analysis plan + amendments, reports, expert-review sheets, data format
 tests/         pytest suite on an illustrative toy knowledge base
@@ -184,11 +185,19 @@ plan was frozen at git tag `prereg-v1` (`docs/analysis_plan.md`); later changes 
 
 ## Benchmark versions
 
-* **v1.0** — the benchmark evaluated in the paper (its file, identified by its SHA-256, is the reference).
+* **v1.0** — the benchmark evaluated in the paper: `data/benchmark/fgkb_reason_main_v1.0.jsonl.gz`.
 * **v1.1** — corrected verbalisation (COREL indefinite `i`, light-verb collocations, preferred lemmas):
   `convert_export.py --lexicon-fixes data/extension/lexicon_fixes_v1_1.json`, then `make_main_bench.py`.
 
 ## Data availability
+
+The benchmark, the human-authored questions, the predictions of the three models and the expert annotations are in
+`data/` and `docs/`. [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) describes every file and the script behind each result
+of the paper. The accuracy figures can be checked without the knowledge base or a GPU:
+
+```bash
+python scripts/exploratory/check_tables.py data/predictions data/benchmark/fgkb_reason_main_v1.0.jsonl.gz
+```
 
 The FunGramKB export is **not** included (`data/raw/` and `data/processed/` are git-ignored); it can be requested
 from the FunGramKB project at <https://fungramkb.ucam.edu>. Concepts authored for this study are in `data/extension/`.
@@ -202,5 +211,5 @@ repository* button gives the full reference from `CITATION.cff`.
 ## Licence
 
 * **Code:** [Apache-2.0](LICENSE).
-* **Data** (`docs/`, `data/extension/`, released benchmark files): [CC BY 4.0](LICENSE-DATA).
+* **Data** (`docs/`, `data/`): [CC BY 4.0](LICENSE-DATA).
 * The FunGramKB export itself is not included and is not covered by these licences.
